@@ -1,9 +1,16 @@
 [package]
-name = "png-of-testosterone-vial"
-version = "0.1.0"
+name = "png-of"
+description = "a simple Discord bot with a single command that sends a single image"
+version = "1.0.0"
 edition = "2024"
 
+[profile.release]
+strip = true
+opt-level = 3
+lto = true
+
 [dependencies]
+clap = { version = "4.6.10", features = ["derive", "env"] }
 dotenvy = "0.15"
 serenity = "0.12"
 tokio = { version = "1", features = ["full"] }

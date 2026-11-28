@@ -12,7 +12,6 @@ FROM debian:latest
 
 WORKDIR /app
 
-COPY --from=builder /app/target/release/png-of-testosterone-vial ./png-of-testosterone-vial
-COPY testosterone.webp ./testosterone.webp
+COPY --from=builder /app/target/release/png-of ./png-of
 
-CMD ["./png-of-testosterone-vial"]
+CMD ["./png-of"]
