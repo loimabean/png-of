@@ -21,3 +21,5 @@ Options:
   -V, --version
           Print version
 ```
+
+every argument can be given as either a command line argument or as an environment variable. this makes it convenient to deploy as a container!
